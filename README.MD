@@ -218,8 +218,172 @@ O Notation === Less than and equal
 n^2 vs n^2. Is n^2 less than and equal to n^2. Its equal so yes n^2 = O(n^2)
 n^3 vs nlog(n). Is n^2 less than nlogn. Nope nlogn is less so n^2 != O(nlogn)
 
-Ω
+Ω === Greater than or equal to
 n^3 vs n^2. Is n^3 greater than or equal to n^2. Yes its greater so n^3 = Ω(n^2)
 n vs logn. Is n greater than or equal to nlogn. Yes it is greater so n = Ω(nlogn)
 n vs n^2. Is n greater than or equal to n^2. No it is less so n != Ω(n^2)
-Θ
+
+Θ Notation === Equal to
+
+n^2/2 - n/2 = Θ(N^2)
+
+
+
+### Mathematical Induction
+
+- Rigorous proof technique used to establish that a statement, formula, or pattern is true for all natural numbers (positive integers)
+
+- It is conceptually identical to knocking over an infinitely long row of dominoes
+
+- Used to prove a sequence of statements S(1), S(2), ...
+S(N) indexed by positive integers
+
+- Proof:
+    - Basis step: prove the statement is true for n = 1
+    - Inductive step: assume that S(N) is true and prove that S(n+1) is true for all n >= 1
+
+
+- The key to proving mathematical induction is to find case n "within" case n+1
+
+
+
+### Recursive Algorithms
+
+- A method of solving a problem where a function calls itself directly or indirectly to break a complex task into smaller, managable subproblems
+
+
+
+- Binary search: Algorithm that finds a certain number using a lo and hi pointer and halving the search area each time
+
+
+### Recurrences
+
+- Definition: Recurrence is an equation or inequality that describes a function in terms of its values on smaller inputs, and one or more base cases
+
+- A mathematical equation that defines a function in terms of its values on smaller inputs
+
+- Primariliy used to moden and analyze time complexity of recursive algorithms
+
+- Multiple methods to solve recurrences
+    - Iteration
+    - Substitution 
+    - Recursion tree
+    - Master
+
+
+### Sorting
+
+- Iterative methods
+    - Insertion sort
+    - Bubble sort
+    - Selection sort
+
+
+- Divide and conquer
+    - Merge sort
+    - Quick sort
+
+
+- Non comparison methods
+    - Counting sort
+    - Radix sort
+    - Bucket sort
+
+
+### Types of analysis
+
+- Worst case
+   - Provides a upper bound on running time
+   - Absolute gurantee that the algorithm would not run longer no matter the inputs
+
+- Best case
+   - Input is the one for which the algorithm runs the fastest
+
+- Average case
+   - Provides a prediction about the running time
+   - Assumes input is random
+
+
+
+### Specialized Data Structures
+
+- Binary Search trees
+
+- Red black trees
+
+- Interval trees
+
+- OS trees
+
+
+### Dynamic Programming
+
+- Algorithmic optimization technique used to solve complex problems by breaking them down into simpler overlapping supproblems and storing their results to avoid redundant calculations
+
+- Typically used to optimize naive recursive algorithms
+
+- Algorithm design technique sort of like divide and conquer
+
+
+### Greedy algorithms
+
+- Algorithmic paradigm that builds up a solution piece by piece, always making the locally optimal choice at each step with the hope of finding a global optimum
+
+- Idea: When we have a choice, always make the best choice we have right now
+
+
+### Graphs
+
+- Applications that invole a set of items and also relationships between them
+
+- Maps, hypertext, circuits, schedules, computer networks
+
+
+### Searching graphs
+
+- Systematically follow the edges of the graph as to visit the vertices of the graph
+
+- Two basic methods
+    - Breadth first search, explore neighboring elements
+    - Depth first search, Explore down to the deepest element
+
+### Minumum spanning trees
+
+- Subset of edges in a connected edge weighted undirected graph that connects all vertices together without any cycles and with the minimum possible total edge weight
+
+- Connected, undirected graph
+
+- Kruskal and Prim algorithms
+
+
+### Shortest path problems
+
+- Input is directed graph and weight function, find the shortest path weight 
+
+- Diskstra's algorithm
+
+- Bellman-Ford
+
+- Dag shortest paths
+
+- Single pair shortest path
+
+- All pairs shortest path
+    - Matrix multiplication, floyd-warshall
+
+- Single destination shortest path
+
+
+### Number theoretic algorithms
+- Secured communication: RSA public key cryptosystem
+- Easy to find large primes
+- Hard to factor the product of large primes
+
+
+
+### NP completeness
+- Not all problems can be solved in polynomial time, some problems cannot be solved by any computer no matter how much time is provided (Turings halting problem)
+
+- Approximation algorithms
+
+- NP complete, NP, NP-hard
